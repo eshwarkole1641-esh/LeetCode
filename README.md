@@ -18,6 +18,7 @@
 | [1773-count-items-matching-a-rule](https://github.com/eshwarkole1641-esh/LeetCode/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [2367-number-of-arithmetic-triplets](https://github.com/eshwarkole1641-esh/LeetCode/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2549-count-distinct-numbers-on-board](https://github.com/eshwarkole1641-esh/LeetCode/tree/main/2549-count-distinct-numbers-on-board/) | Easy |
+| [2639-find-the-width-of-columns-of-a-grid](https://github.com/eshwarkole1641-esh/LeetCode/tree/main/2639-find-the-width-of-columns-of-a-grid/) | Easy |
 | [2789-largest-element-in-an-array-after-merge-operations](https://github.com/eshwarkole1641-esh/LeetCode/tree/main/2789-largest-element-in-an-array-after-merge-operations/) | Medium |
 | [3285-find-indices-of-stable-mountains](https://github.com/eshwarkole1641-esh/LeetCode/tree/main/3285-find-indices-of-stable-mountains/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/eshwarkole1641-esh/LeetCode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
@@ -120,6 +121,7 @@
 | ------- | ------- |
 | [0733-flood-fill](https://github.com/eshwarkole1641-esh/LeetCode/tree/main/0733-flood-fill/) | Easy |
 | [1030-matrix-cells-in-distance-order](https://github.com/eshwarkole1641-esh/LeetCode/tree/main/1030-matrix-cells-in-distance-order/) | Easy |
+| [2639-find-the-width-of-columns-of-a-grid](https://github.com/eshwarkole1641-esh/LeetCode/tree/main/2639-find-the-width-of-columns-of-a-grid/) | Easy |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/eshwarkole1641-esh/LeetCode/tree/main/3402-minimum-operations-to-make-columns-strictly-increasing/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
