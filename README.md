@@ -35,6 +35,7 @@
 | ------- | ------- |
 | [0050-powx-n](https://github.com/eshwarkole1641-esh/LeetCode/tree/main/0050-powx-n/) | Medium |
 | [0069-sqrtx](https://github.com/eshwarkole1641-esh/LeetCode/tree/main/0069-sqrtx/) | Easy |
+| [0728-self-dividing-numbers](https://github.com/eshwarkole1641-esh/LeetCode/tree/main/0728-self-dividing-numbers/) | Easy |
 | [0877-stone-game](https://github.com/eshwarkole1641-esh/LeetCode/tree/main/0877-stone-game/) | Medium |
 | [1030-matrix-cells-in-distance-order](https://github.com/eshwarkole1641-esh/LeetCode/tree/main/1030-matrix-cells-in-distance-order/) | Easy |
 | [1266-minimum-time-visiting-all-points](https://github.com/eshwarkole1641-esh/LeetCode/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
